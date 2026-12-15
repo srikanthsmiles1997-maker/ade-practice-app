@@ -3,7 +3,7 @@
 Interview prep for **Azure Data Engineer** roles, running on your own machine.
 
 - **Practice**: 90 questions (30 easy, 30 medium, 30 hard). Each one shows the input tables and the expected output. Write the answer in **SQL**, then in **PySpark**. Submit and get an instant pass or fail. Pass both to unlock the next question. Hints and reference solutions are there when you need them.
-- **Interview Q&A**: a searchable bank of real interview questions with answers covering Databricks, Spark, Delta Lake, ADF, Synapse, ADLS, Unity Catalog, production issues and scenarios. Mark questions as *known* or *revisit*.
+- **Interview Q&A**: a searchable bank of 166 interview questions with answers: Databricks, Spark internals and performance, Delta Lake, ADF, Synapse/ADLS, Unity Catalog, **production issues and fixes**, design scenarios, SQL, PySpark coding and project/behavioral questions. Filter by topic and mark questions as *known* or *revisit*.
 - **Progress**: tracks what you've solved, saved locally.
 
 ## Install (one command)
