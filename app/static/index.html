@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADE Practice</title>
+<link rel="stylesheet" href="/static/vendor/codemirror/codemirror.css">
+<link rel="stylesheet" href="/static/vendor/codemirror/dracula.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">ADE <span>Practice</span></div>
+  <nav>
+    <button class="nav-btn active" data-view="practice">Practice</button>
+    <button class="nav-btn" data-view="interview">Interview Q&amp;A</button>
+    <button class="nav-btn" data-view="progress">Progress</button>
+  </nav>
+  <div class="spark-status" id="sparkStatus" title="Local Spark engine">Spark: starting…</div>
+</header>
+
+<main>
+  <!-- PRACTICE -->
+  <section id="view-practice" class="view active">
+    <aside class="sidebar">
+      <div class="filters">
+        <div class="seg" id="levelFilter">
+          <button data-level="all" class="on">All</button>
+          <button data-level="easy">Easy</button>
+          <button data-level="medium">Medium</button>
+          <button data-level="hard">Hard</button>
+        </div>
+        <input id="qSearch" type="search" placeholder="Search title or topic…">
+        <label class="chk"><input type="checkbox" id="hideDone"> Hide completed</label>
+      </div>
+      <ol id="qList" class="qlist"></ol>
+    </aside>
+
+    <div class="workspace" id="workspace">
+      <div class="empty">Pick a question to start.</div>
+    </div>
+  </section>
+
+  <!-- INTERVIEW -->
+  <section id="view-interview" class="view">
+    <div class="iv-wrap">
+      <div class="iv-head">
+        <input id="ivSearch" type="search" placeholder="Search questions and answers…">
+        <select id="ivTopic"><option value="">All topics</option></select>
+        <select id="ivMark">
+          <option value="">All</option>
+          <option value="revisit">Marked to revisit</option>
+          <option value="known">Marked as known</option>
+          <option value="none">Not marked</option>
+        </select>
+        <button id="ivExpand" class="ghost">Expand all</button>
+        <span id="ivCount" class="muted"></span>
+      </div>
+      <div id="ivList"></div>
+    </div>
+  </section>
+
+  <!-- PROGRESS -->
+  <section id="view-progress" class="view">
+    <div class="prog-wrap" id="progWrap"></div>
+  </section>
+</main>
+
+<script src="/static/vendor/codemirror/codemirror.js"></script>
+<script src="/static/vendor/codemirror/sql.js"></script>
+<script src="/static/vendor/codemirror/python.js"></script>
+<script src="/static/vendor/codemirror/matchbrackets.js"></script>
+<script src="/static/vendor/codemirror/closebrackets.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
